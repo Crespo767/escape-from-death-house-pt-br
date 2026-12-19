@@ -29,6 +29,11 @@ Adaptação e tradução completa para o Português Brasileiro (PT-BR) do primei
 
 ---
 
+## Atualização na v1.0.18
+
+- **Magia `Forma Etérea` de Rose e Thorn:** corrigida para `method: "innate"` e `spellSlot: false` tanto em `cosrl-arca-actors` quanto em `cosrl-arca-adventure`, evitando o erro de falta de espaços de magia ao usar o recurso.
+- **Aviso importante de importação:** importe o arco **apenas** pelo compêndio de **Aventura** (`Curse of Strahd: Reloaded | Arco A - Fuga da Casa da Morte`) **mantendo os IDs dos documentos**. Evite importar cenas isoladas de `cosrl-arca-scenes` em paralelo com atores importados sem IDs preservados — os dois packs usam IDs internos distintos, o que gera pastas duplicadas e tokens apontando para atores inexistentes.
+
 ## Atualização dos controles na v1.0.17
 
 Esta versão corrige os botões **Valsa para Klara**, **Tranca da Escada do Sótão** e **Blecaute Sobrenatural**. A música e as imagens alternativas são pré-carregadas ao abrir a mansão; o blecaute não aguarda mais um fade de 3 segundos e pode restaurar o estado anterior. A escada secreta passa a respeitar a altura do sótão.

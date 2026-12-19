@@ -22,3 +22,8 @@ package/
 dist/
 build/
 node_modules/
+
+# Secrets / local environment
+.env
+.env.*
+!.env.example

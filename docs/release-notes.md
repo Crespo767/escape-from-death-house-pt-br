@@ -1,9 +1,8 @@
-Correções dos controles da Mansão Durst no Foundry VTT v13:
+Correções de conjuração de NPCs e documentação de importação na v1.0.18:
 
-- **Blecaute sobrenatural:** removida a espera de 3 segundos; atualização em lotes das 33 luzes, 5 sons e 4 imagens dos andares. O efeito mantém sua iluminação atmosférica original e restaura o estado anterior no segundo clique, inclusive após recarregar a sessão. Cliques simultâneos são ignorados durante a operação e falhas de gravação acionam recuperação.
-- **Tranca do sótão:** usa o gatilho da própria cena e só confirma o estado após gravá-lo. Corrigidas a altura da região da escada secreta (30–39) e a altura dos tokens ao atravessar entre sótão e porão.
-- **Valsa para Klara:** pré-carregamento da música ao abrir a mansão, preservando a proteção contra áudio sobreposto. Intervalo dos três botões reduzido de até 3 segundos para 0,75 segundo.
-- **Instalação:** pacote inclui os novos scripts e uma macro para atualizar cenas já importadas. A URL permanente de instalação continua igual.
-- **Validação:** testes automatizados de importação, restauração, concorrência, alvos ausentes, permissões e recuperação de erros; arquivo OGG decodificado integralmente sem erros. Teste audiovisual em sessão multiplayer ainda necessário.
+- **`Forma Etérea` (Rosavalda 'Rose' Durst e Thornboldt 'Thorn' Durst):** alterada de `method: "spell"` (`spellSlot: true`) para `method: "innate"` (`spellSlot: false`) tanto em `cosrl-arca-actors` quanto em `cosrl-arca-adventure`, eliminando o aviso de ausência de espaços de magia ao conjurar.
+- **Guia de importação (`README.md`):** adicionado aviso para importar o arco apenas pelo compêndio de Aventura mantendo os IDs dos documentos, evitando pastas duplicadas e tokens com referência quebrada.
+- **Higiene do repositório:** adicionado `.env` ao `.gitignore`.
+- **Validação:** `npm test` executado com sucesso e varredura automatizada confirmou `0` ocorrências nos compêndios.
 
-**Cenas existentes:** atualizar o módulo não altera automaticamente documentos já importados no mundo. Veja a seção de atualização dos controles no README; a macro fornecida atualiza apenas os controles e a escada, preservando tokens e demais documentos da cena.
+**Cenas/atores já importados no mundo:** atualizar o módulo não altera automaticamente documentos já importados. Em mundos existentes, ajuste manualmente `Forma Etérea` em Rose e Thorn para Magia Inata (sem consumir espaço).
